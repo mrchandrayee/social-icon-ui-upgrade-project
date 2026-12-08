@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Social Icon UI Upgrade</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>SOCIAL ICON UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="demo">
+    <h2>BASIC SOCIAL ICON UI</h2>
+    <div class="basic-social social-row" aria-label="Basic social links">
+      <a class="basic-icon facebook" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/></svg>
+      </a>
+      <a class="basic-icon instagram" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle class="dot" cx="17.5" cy="6.8" r="1"/></svg>
+      </a>
+      <a class="basic-icon x-social" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.8l10.2 16h-3.8L5 4Zm1.1 0 12.8 16M19 4 5 20"/></svg>
+      </a>
+      <a class="basic-icon linkedin" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9v10M6.5 5.5v.1M10.5 19v-6c0-2 1.2-3.3 3-3.3s3 1.2 3 3.3v6M10.5 10v9"/></svg>
+      </a>
+    </div>
+  </section>
+
+  <section class="demo premium-demo">
+    <h2>PREMIUM SOCIAL ICON UI</h2>
+    <div class="premium-social social-row" aria-label="Premium social links">
+      <a class="premium-social facebook" href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+        <span class="social-sphere"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.5 21v-8h2.7l.4-3.1h-3.1v-2c0-.9.3-1.5 1.6-1.5h1.7V3.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.3V13h2.8v8h3.4Z"/></svg></span>
+      </a>
+      <a class="premium-social instagram" href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+        <span class="social-sphere"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="4"/><circle cx="12" cy="12" r="3.5"/><circle class="dot" cx="17.5" cy="6.8" r="1"/></svg></span>
+      </a>
+      <a class="premium-social twitter" href="https://x.com/" target="_blank" rel="noopener noreferrer" aria-label="X">
+        <span class="social-sphere"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h3.8l10.2 16h-3.8L5 4Zm1.1 0 12.8 16M19 4 5 20"/></svg></span>
+      </a>
+      <a class="premium-social linkedin" href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+        <span class="social-sphere"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.5 9v10M6.5 5.5v.1M10.5 19v-6c0-2 1.2-3.3 3-3.3s3 1.2 3 3.3v6M10.5 10v9"/></svg></span>
+      </a>
+    </div>
+  </section>
+
+  <section class="code-grid" aria-label="Readable code snippets from the video">
+    <div class="code-window">
+      <div class="window-head"><i></i><i></i><i></i><b>HTML</b></div>
+      <pre><code>&lt;div class="premium-social-icons"&gt;
+  &lt;a href="#" class="premium-social facebook"&gt;
+    &lt;span class="social-sphere"&gt;
+      &lt;i class="fa-brands fa-facebook-f"&gt;&lt;/i&gt;
+    &lt;/span&gt;
+  &lt;/a&gt;
+  &lt;a href="#" class="premium-social instagram"&gt;
+    &lt;span class="social-sphere"&gt;
+      &lt;i class="fa-brands fa-instagram"&gt;&lt;/i&gt;
+    &lt;/span&gt;
+  &lt;/a&gt;
+  &lt;a href="#" class="premium-social twitter"&gt;
+    &lt;span class="social-sphere"&gt;
+      &lt;i class="fa-brands fa-x-twitter"&gt;&lt;/i&gt;
+    &lt;/span&gt;
+  &lt;/a&gt;
+  &lt;a href="#" class="premium-social linkedin"&gt;
+    &lt;span class="social-sphere"&gt;
+      &lt;i class="fa-brands fa-linkedin-in"&gt;&lt;/i&gt;
+    &lt;/span&gt;
+  &lt;/a&gt;
+&lt;/div&gt;</code></pre>
+    </div>
+    <div class="code-window">
+      <div class="window-head"><i></i><i></i><i></i><b>CSS</b></div>
+      <pre><code><em>.premium-social</em> { perspective: 600px; }
+
+<em>.social-sphere</em> {
+  border: 2px solid #dfe5f0;
+  border-radius: 50%;
+  background: #ffffff;
+  color: #20283b;
+  transform-style: preserve-3d;
+}
+
+<em>.premium-social.facebook</em> {
+  --brand: #1877f2;
+  --shade: #0752bd;
+}
+
+<em>.premium-social:hover .social-sphere</em> {
+  background: var(--brand);
+  box-shadow: inset -8px -9px 9px rgba(0,0,0,.25),
+    inset 5px 6px 12px rgba(255,255,255,.45),
+    0 2px 0 var(--shade), 0 10px 16px rgba(25,45,90,.22);
+}
+
+<em>.premium-social:active .social-sphere</em> {
+  transform: translateY(3px) rotateX(5deg) scale(.94);
+}</code></pre>
+    </div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+</main>
+<script src="js/app.js"></script>
+</body>
+</html>
